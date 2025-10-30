@@ -10,8 +10,8 @@ It demonstrates clean architecture, REST API design, and modern UI components.
 - Optimized SQL queries
 
 ## 🛠️ Tech Stack
-- **Backend:** ASP.NET Core, Entity Framework, C#
-- **Frontend:** React (Hooks, Redux, TypeScript)
+- **Backend:** cd backend dotnet run
+- **Frontend:** cd frontend npm start
 - **Database:** SQL Server
 - **Cloud:** Azure Web Apps
 
